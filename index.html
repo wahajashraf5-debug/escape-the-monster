@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#071b18" />
+  <title>Escape The Monster</title>
+</head>
+<body>
+  <div id="app">
+    <div id="hud" class="hidden">
+      <div class="pill">DISTANCE <b id="distance">0 m</b></div>
+      <div class="pill">COINS <b id="coins">0</b></div>
+      <button id="pauseBtn" class="small-btn" aria-label="Pause">Ⅱ</button>
+    </div>
+
+    <section id="menu" class="overlay">
+      <div class="menu-card">
+        <div class="eyebrow">3D SURVIVAL RUNNER</div>
+        <h1>ESCAPE THE<br><span>MONSTER</span></h1>
+        <p>Run fast. Dodge the danger. Beat your record.</p>
+        <div class="stats">
+          <div><small>BEST DISTANCE</small><strong id="best">0 m</strong></div>
+          <div><small>YOUR COINS</small><strong id="bank">0</strong></div>
+        </div>
+        <button id="playBtn" class="primary">PLAY NOW</button>
+        <div class="hint">Swipe ← → to change lanes · Swipe ↑ to jump · Swipe ↓ to slide</div>
+      </div>
+    </section>
+
+    <section id="gameover" class="overlay hidden">
+      <div class="menu-card">
+        <div class="eyebrow">RUN COMPLETE</div>
+        <h2>CAUGHT!</h2>
+        <p>The monster got a little too close.</p>
+        <div class="stats">
+          <div><small>DISTANCE</small><strong id="finalDistance">0 m</strong></div>
+          <div><small>COINS THIS RUN</small><strong id="finalCoins">0</strong></div>
+        </div>
+        <button id="retryBtn" class="primary">RUN AGAIN</button>
+        <button id="menuBtn" class="secondary">MAIN MENU</button>
+      </div>
+    </section>
+
+    <section id="pause" class="overlay hidden">
+      <div class="menu-card compact">
+        <div class="eyebrow">TAKE A BREATHER</div>
+        <h2>PAUSED</h2>
+        <button id="resumeBtn" class="primary">RESUME</button>
+        <button id="quitBtn" class="secondary">MAIN MENU</button>
+      </div>
+    </section>
+
+    <div id="toast">Swipe to move!</div>
+    <div id="loading">BUILDING YOUR ESCAPE...</div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
